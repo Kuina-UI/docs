@@ -26,6 +26,7 @@ const desktopLinks = computed(() => [
     </template>
 
     <UNavigationMenu :items="desktopLinks" variant="link" />
+    <KOverlayHost />
 
     <template #right>
       <UTooltip text="Search" :kbds="['meta', 'K']" ignore-non-keyboard-focus>

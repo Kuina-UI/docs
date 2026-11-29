@@ -8,10 +8,13 @@ import {
   KDatePickerField,
   KDateRangePicker,
   KDateRangePickerField,
+  KDrawer,
   KInput,
   KLoadingDots,
   KLoadingIndicator,
   KMenu,
+  KModal,
+  KOverlayHost,
   KPagination,
   KPopover,
   KRadioGroup,
@@ -42,10 +45,13 @@ export default defineNuxtPlugin((nuxtApp) => {
   nuxtApp.vueApp.component('KDatePickerField', KDatePickerField)
   nuxtApp.vueApp.component('KDateRangePicker', KDateRangePicker)
   nuxtApp.vueApp.component('KDateRangePickerField', KDateRangePickerField)
+  nuxtApp.vueApp.component('KDrawer', KDrawer)
   nuxtApp.vueApp.component('KInput', KInput)
   nuxtApp.vueApp.component('KLoadingDots', KLoadingDots)
   nuxtApp.vueApp.component('KLoadingIndicator', KLoadingIndicator)
   nuxtApp.vueApp.component('KMenu', KMenu)
+  nuxtApp.vueApp.component('KModal', KModal)
+  nuxtApp.vueApp.component('KOverlayHost', KOverlayHost)
   nuxtApp.vueApp.component('KPagination', KPagination)
   nuxtApp.vueApp.component('KPopover', KPopover)
   nuxtApp.vueApp.component('KRadioGroup', KRadioGroup)
