@@ -22,6 +22,7 @@ import {
   KSegmentedControl,
   KSelect,
   KSelectField,
+  KSeparator,
   KSlider,
   KSwitch,
   KTable,
@@ -59,6 +60,7 @@ export default defineNuxtPlugin((nuxtApp) => {
   nuxtApp.vueApp.component('KSegmentedControl', KSegmentedControl)
   nuxtApp.vueApp.component('KSelect', KSelect)
   nuxtApp.vueApp.component('KSelectField', KSelectField)
+  nuxtApp.vueApp.component('KSeparator', KSeparator)
   nuxtApp.vueApp.component('KSlider', KSlider)
   nuxtApp.vueApp.component('KSwitch', KSwitch)
   nuxtApp.vueApp.component('KTable', KTable)
